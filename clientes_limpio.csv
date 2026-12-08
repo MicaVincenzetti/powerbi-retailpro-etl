@@ -1,0 +1,241 @@
+﻿id_cliente,nombre_cliente,email,ciudad,segmento,fecha_registro,id_territorio
+1,Lucía Suárez,lucia.suarez1@mail.com,San Miguel de Tucumán,Minorista,,1
+2,Santiago Torres,santiago.torres2@mail.com,Resistencia,Minorista,2023-07-01,2
+3,Carolina Sánchez,carolina.sanchez3@mail.com,CABA,Minorista,2024-11-24,3
+4,Florencia Martínez,florencia.martinez4@mail.com,Rosario,Minorista,2023-03-15,4
+5,Martín Muñoz,No informado,San Luis,Minorista,2022-04-16,5
+6,Bruno Benítez,bruno.benitez6@mail.com,Neuquén,Minorista,2023-10-30,6
+7,Paula Romero,paula.romero7@mail.com,Río Gallegos,Minorista,2024-03-12,7
+8,Diego Ramírez,diego.ramirez8@mail.com,Paraná,PyME,2023-02-04,8
+9,Paula Romero,paula.romero9@mail.com,Salta,Minorista,2022-01-18,1
+10,Lucía Ramírez,lucia.ramirez10@mail.com,Posadas,Minorista,2023-02-09,2
+11,Nicolás Díaz,nicolas.diaz11@mail.com,CABA,Minorista,2023-08-24,3
+12,Carolina Gómez,carolina.gomez12@mail.com,Mar del Plata,Corporativo,2024-05-18,4
+13,Sofía Pérez,No informado,San Juan,PyME,2022-06-20,5
+14,María Suárez,No informado,Neuquén,PyME,2022-09-19,6
+15,María Molina,maria.molina15@mail.com,Comodoro Rivadavia,Corporativo,2022-06-18,7
+16,Santiago Pérez,santiago.perez16@mail.com,Villa María,Minorista,2023-10-31,8
+17,Carolina Álvarez,carolina.alvarez17@mail.com,Santiago del Estero,Minorista,2024-06-18,1
+18,Bruno Herrera,bruno.herrera18@mail.com,No informada,Minorista,2024-03-08,2
+19,Camila Ramírez,camila.ramirez19@mail.com,Cañuelas,Minorista,2024-09-15,3
+20,Florencia Ruiz,florencia.ruiz20@mail.com,Mar del Plata,PyME,2024-03-05,4
+21,Juan Molina,juan.molina21@mail.com,No informada,PyME,2024-10-27,5
+22,Carolina García,carolina.garcia22@mail.com,Añelo,Corporativo,2023-04-04,6
+23,Paula Sánchez,paula.sanchez23@mail.com,Río Gallegos,PyME,2022-08-15,7
+24,Lucía Flores,lucia.flores24@mail.com,Villa María,Minorista,2022-08-25,8
+25,Juan Herrera,juan.herrera25@mail.com,Santiago del Estero,Minorista,2022-01-24,1
+26,Santiago Martínez,santiago.martinez26@mail.com,Formosa,Minorista,2024-01-21,2
+27,Camila Pérez,camila.perez27@mail.com,Morón,Minorista,2023-10-22,3
+28,Federico Flores,No informado,Santa Fe,Corporativo,2024-01-20,4
+29,Agustina Benítez,agustina.benitez29@mail.com,San Juan,PyME,2022-05-08,5
+30,Diego Ruiz,diego.ruiz30@mail.com,Neuquén,Minorista,2022-09-30,6
+31,Tomás Castro,tomas.castro31@mail.com,Río Gallegos,Minorista,2024-09-23,7
+32,Diego Peña,diego.pena32@mail.com,Villa María,Minorista,,8
+33,Federico Flores,federico.flores33@mail.com,San Salvador de Jujuy,Minorista,2022-10-27,1
+34,Bruno López,bruno.lopez34@mail.com,Posadas,Sin segmento,2022-02-27,2
+35,Martín Ramírez,martin.ramirez35@mail.com,Cañuelas,Minorista,2023-10-15,3
+36,Julieta Herrera,julieta.herrera36@mail.com,Mar del Plata,Minorista,2024-10-23,4
+37,Mateo Herrera,mateo.herrera37@mail.com,San Luis,Minorista,2023-06-17,5
+38,Camila Molina,camila.molina38@mail.com,Añelo,Minorista,2023-06-04,6
+39,Federico Suárez,federico.suarez39@mail.com,Río Gallegos,Minorista,2022-01-18,7
+40,Tomás García,tomas.garcia40@mail.com,Villa María,PyME,2024-03-19,8
+41,Carolina Flores,carolina.flores41@mail.com,Santiago del Estero,Minorista,2023-12-30,1
+42,Diego García,diego.garcia42@mail.com,Posadas,Minorista,2022-01-22,2
+43,Santiago López,santiago.lopez43@mail.com,San Isidro,Corporativo,2023-11-26,3
+44,Mateo García,No informado,Santa Fe,Minorista,2023-12-15,4
+45,Martín Rodríguez,martin.rodriguez45@mail.com,San Juan,Minorista,2024-11-29,5
+46,Gonzalo Ramírez,gonzalo.ramirez46@mail.com,Neuquén,Minorista,2022-01-02,6
+47,Bruno Castro,bruno.castro47@mail.com,Río Gallegos,PyME,2024-10-12,7
+48,Julieta López,julieta.lopez48@mail.com,Villa María,Minorista,2023-11-11,8
+49,Gonzalo García,No informado,Santiago del Estero,PyME,2024-01-09,1
+50,Diego Pérez,diego.perez50@mail.com,Formosa,Minorista,2022-04-17,2
+51,María Sánchez,maria.sanchez51@mail.com,San Isidro,Minorista,2024-05-22,3
+52,Carolina García,carolina.garcia52@mail.com,Rosario,PyME,2023-10-08,4
+53,Paula Díaz,paula.diaz53@mail.com,San Luis,Minorista,2023-11-08,5
+54,Valentina Benítez,valentina.benitez54@mail.com,Neuquén,PyME,2023-12-27,6
+55,Bruno García,bruno.garcia55@mail.com,Río Gallegos,Minorista,2024-09-20,7
+56,Martín Rodríguez,martin.rodriguez56@mail.com,No informada,Minorista,2024-09-15,8
+57,Bruno Ramírez,bruno.ramirez57@mail.com,Santiago del Estero,Sin segmento,2024-05-27,1
+58,Carolina López,carolina.lopez58@mail.com,Posadas,Minorista,2023-06-08,2
+59,Florencia Ramírez,florencia.ramirez59@mail.com,CABA,Sin segmento,2024-01-21,3
+60,Carolina Castro,carolina.castro60@mail.com,Santa Fe,Minorista,2022-03-14,4
+61,Florencia López,florencia.lopez61@mail.com,San Luis,Minorista,2023-07-21,5
+62,Julieta Castro,julieta.castro62@mail.com,General Roca,Corporativo,2022-06-13,6
+63,Juan Ramírez,juan.ramirez63@mail.com,Río Gallegos,PyME,2023-03-24,7
+64,Carolina Romero,carolina.romero64@mail.com,Rafaela,Corporativo,2024-09-08,8
+65,Lucía Álvarez,lucia.alvarez65@mail.com,Salta,Minorista,2024-01-19,1
+66,Camila Martínez,camila.martinez66@mail.com,Posadas,Minorista,2022-05-04,2
+67,Ñusta Díaz,nusta.diaz67@mail.com,San Isidro,Minorista,2023-07-22,3
+68,Mateo Molina,mateo.molina68@mail.com,Mar del Plata,Minorista,2022-07-29,4
+69,Sofía Acosta,sofia.acosta69@mail.com,Mendoza,Minorista,2022-11-27,5
+70,Bruno Romero,bruno.romero70@mail.com,Bariloche,Minorista,2022-03-12,6
+71,Sofía Martínez,sofia.martinez71@mail.com,Ushuaia,Minorista,2023-10-21,7
+72,María Molina,No informado,No informada,Minorista,2023-06-01,8
+73,Lucía Álvarez,lucia.alvarez73@mail.com,Santiago del Estero,Sin segmento,2022-04-17,1
+74,Lucía Núñez,lucia.nunez74@mail.com,Formosa,Minorista,2023-12-23,2
+75,Sofía Ruiz,sofia.ruiz75@mail.com,La Plata,Minorista,2024-08-18,3
+76,María Flores,No informado,Mar del Plata,Minorista,2023-05-02,4
+77,María Molina,maria.molina77@mail.com,Mendoza,PyME,2022-12-25,5
+78,Bruno Ruiz,bruno.ruiz78@mail.com,General Roca,Minorista,2023-10-03,6
+79,Diego López,diego.lopez79@mail.com,Ushuaia,Minorista,2024-07-01,7
+80,Julieta Álvarez,julieta.alvarez80@mail.com,Rafaela,Minorista,2024-12-22,8
+81,Lucía Herrera,lucia.herrera81@mail.com,Salta,Minorista,2023-01-29,1
+82,Tomás Benítez,tomas.benitez82@mail.com,Posadas,Minorista,2024-03-22,2
+83,Sofía Benítez,sofia.benitez83@mail.com,San Isidro,Minorista,2024-12-28,3
+84,Mateo Ruiz,No informado,Rosario,Minorista,2023-08-20,4
+85,Camila Martínez,camila.martinez85@mail.com,San Luis,Minorista,2024-05-26,5
+86,Agustina Ruiz,agustina.ruiz86@mail.com,General Roca,PyME,2023-08-13,6
+87,Paula Ramírez,paula.ramirez87@mail.com,Ushuaia,Minorista,2023-04-16,7
+88,Florencia Molina,florencia.molina88@mail.com,Villa María,Minorista,2024-10-24,8
+89,Camila Romero,camila.romero89@mail.com,San Miguel de Tucumán,Minorista,2022-03-24,1
+90,Julieta Torres,julieta.torres90@mail.com,Corrientes,Minorista,2023-09-10,2
+91,Sofía Herrera,sofia.herrera91@mail.com,No informada,Minorista,2024-10-25,3
+92,Camila Flores,camila.flores92@mail.com,Santa Fe,Minorista,2023-05-11,4
+93,Paula López,paula.lopez93@mail.com,San Luis,Minorista,2023-05-13,5
+94,Nicolás Flores,nicolas.flores94@mail.com,Neuquén,Minorista,2024-05-24,6
+95,María Gómez,maria.gomez95@mail.com,Río Gallegos,Minorista,2023-04-07,7
+96,Diego Suárez,diego.suarez96@mail.com,Paraná,Minorista,2022-03-31,8
+97,Juan Martínez,No informado,Salta,Minorista,2024-08-20,1
+98,Lucía Torres,lucia.torres98@mail.com,Resistencia,Corporativo,2022-12-03,2
+99,Mateo Pérez,mateo.perez99@mail.com,San Isidro,Minorista,2024-07-29,3
+100,Nicolás Pérez,nicolas.perez100@mail.com,Rosario,Minorista,2023-11-15,4
+101,Federico Ramírez,federico.ramirez101@mail.com,Mendoza,Minorista,2022-02-23,5
+102,Carolina Molina,carolina.molina102@mail.com,Neuquén,Minorista,2023-05-18,6
+103,Federico Castaño,federico.castano103@mail.com,Río Gallegos,Minorista,2024-10-24,7
+104,Mateo Flores,mateo.flores104@mail.com,Rafaela,Minorista,2024-09-08,8
+105,Tomás Flores,tomas.flores105@mail.com,San Miguel de Tucumán,Minorista,2022-03-03,1
+106,Martín García,No informado,Corrientes,Minorista,2022-05-29,2
+107,María Flores,maria.flores107@mail.com,Morón,Minorista,2023-10-12,3
+108,Martín Molina,martin.molina108@mail.com,Rosario,Minorista,2022-07-17,4
+109,Valentina Martínez,valentina.martinez109@mail.com,San Luis,Minorista,2022-09-07,5
+110,Tomás Herrera,tomas.herrera110@mail.com,No informada,Minorista,2024-12-04,6
+111,Valentina Molina,valentina.molina111@mail.com,Comodoro Rivadavia,Minorista,2022-09-02,7
+112,Mateo Ruiz,mateo.ruiz112@mail.com,Rafaela,Corporativo,2023-07-05,8
+113,Camila Molina,camila.molina113@mail.com,San Miguel de Tucumán,Minorista,2023-07-01,1
+114,Bruno Díaz,bruno.diaz114@mail.com,Formosa,Minorista,2023-10-23,2
+115,Nicolás Rodríguez,nicolas.rodriguez115@mail.com,No informada,PyME,2022-02-16,3
+116,Camila Ruiz,camila.ruiz116@mail.com,Santa Fe,Minorista,2023-04-30,4
+117,Santiago Romero,santiago.romero117@mail.com,Mendoza,Minorista,2023-04-24,5
+118,Sofía Álvarez,sofia.alvarez118@mail.com,Neuquén,Minorista,2023-02-10,6
+119,Carolina Álvarez,carolina.alvarez119@mail.com,Comodoro Rivadavia,Minorista,2022-02-18,7
+120,Agustina López,agustina.lopez120@mail.com,Paraná,Minorista,2022-04-07,8
+121,Diego García,diego.garcia121@mail.com,San Salvador de Jujuy,Minorista,2022-06-15,1
+122,Martín Romero,martin.romero122@mail.com,Posadas,Minorista,2024-12-04,2
+123,Agustina Álvarez,agustina.alvarez123@mail.com,CABA,Corporativo,2024-07-28,3
+124,Florencia Torres,florencia.torres124@mail.com,Santa Fe,Minorista,2022-01-05,4
+125,Martín Ramírez,martin.ramirez125@mail.com,San Luis,Minorista,2022-07-06,5
+126,Carolina Ramírez,carolina.ramirez126@mail.com,Neuquén,Minorista,2024-01-23,6
+127,Carolina García,carolina.garcia127@mail.com,Comodoro Rivadavia,Corporativo,2022-05-29,7
+128,Agustina Acosta,agustina.acosta128@mail.com,Paraná,Corporativo,2024-11-29,8
+129,Camila Pérez,camila.perez129@mail.com,Salta,Minorista,2023-04-08,1
+130,Lucía Suárez,lucia.suarez130@mail.com,Posadas,Minorista,2024-09-25,2
+131,Martín Acosta,martin.acosta131@mail.com,San Isidro,Corporativo,2024-11-19,3
+132,Santiago Castro,santiago.castro132@mail.com,Santa Fe,Minorista,2024-02-29,4
+133,Juan Ramírez,juan.ramirez133@mail.com,San Luis,Corporativo,2024-02-19,5
+134,Bruno Acosta,bruno.acosta134@mail.com,Neuquén,Minorista,2022-03-10,6
+135,Martín Ruiz,martin.ruiz135@mail.com,Río Gallegos,Minorista,2024-05-30,7
+136,Tomás Pérez,tomas.perez136@mail.com,Villa María,Minorista,2023-02-01,8
+137,Paula Sánchez,paula.sanchez137@mail.com,Salta,Minorista,2023-04-30,1
+138,Agustina Martínez,agustina.martinez138@mail.com,Posadas,Minorista,2023-10-28,2
+139,Diego López,No informado,San Isidro,Minorista,2024-12-26,3
+140,Diego Sánchez,diego.sanchez140@mail.com,Mar del Plata,PyME,2024-06-09,4
+141,Carolina Romero,carolina.romero141@mail.com,Mendoza,Minorista,2024-10-13,5
+142,Diego Gómez,diego.gomez142@mail.com,General Roca,Minorista,2023-11-18,6
+143,Martín López,martin.lopez143@mail.com,Ushuaia,PyME,,7
+144,Carolina Martínez,carolina.martinez144@mail.com,Rafaela,Minorista,2023-01-08,8
+145,Diego Acosta,diego.acosta145@mail.com,San Salvador de Jujuy,Corporativo,2022-02-27,1
+146,Martín Gómez,martin.gomez146@mail.com,Posadas,Minorista,2022-07-10,2
+147,Mateo Molina,mateo.molina147@mail.com,Morón,Minorista,2024-04-26,3
+148,Martín Ibañez,martin.ibanez148@mail.com,No informada,PyME,2024-05-02,4
+149,Juan Díaz,juan.diaz149@mail.com,Mendoza,Minorista,2023-10-10,5
+150,Bruno Romero,bruno.romero150@mail.com,Neuquén,Minorista,2023-10-09,6
+151,Lucía Díaz,lucia.diaz151@mail.com,Comodoro Rivadavia,Minorista,2024-09-29,7
+152,Florencia Romero,florencia.romero152@mail.com,Paraná,Minorista,2024-05-04,8
+153,Bruno Díaz,bruno.diaz153@mail.com,Santiago del Estero,Minorista,2023-08-16,1
+154,Sofía Gómez,sofia.gomez154@mail.com,Posadas,Minorista,2024-06-09,2
+155,Diego Gómez,diego.gomez155@mail.com,La Plata,PyME,2024-05-08,3
+156,Camila Gómez,camila.gomez156@mail.com,Santa Fe,Minorista,2023-09-14,4
+157,Carolina Álvarez,carolina.alvarez157@mail.com,San Luis,Minorista,2023-08-04,5
+158,Julieta Díaz,julieta.diaz158@mail.com,No informada,PyME,2023-04-04,6
+159,Santiago Álvarez,santiago.alvarez159@mail.com,Río Gallegos,Minorista,2022-01-09,7
+160,Gonzalo Martínez,No informado,Paraná,PyME,2022-09-26,8
+161,Tomás Ruiz,tomas.ruiz161@mail.com,San Salvador de Jujuy,Minorista,2024-12-29,1
+162,Julieta Álvarez,No informado,Formosa,Minorista,2022-12-24,2
+163,Lucía Rodríguez,lucia.rodriguez163@mail.com,San Isidro,Sin segmento,2023-01-27,3
+164,Diego Ruiz,diego.ruiz164@mail.com,Santa Fe,Minorista,2022-09-16,4
+165,Juan Benítez,juan.benitez165@mail.com,San Luis,PyME,2024-10-15,5
+166,Santiago Álvarez,santiago.alvarez166@mail.com,Bariloche,Minorista,2022-10-09,6
+167,Carolina Gómez,carolina.gomez167@mail.com,Río Gallegos,Sin segmento,2022-06-18,7
+168,Martín Díaz,martin.diaz168@mail.com,Villa María,Minorista,2024-09-19,8
+169,María López,No informado,San Salvador de Jujuy,PyME,2022-02-06,1
+170,Sofía Ruiz,sofia.ruiz170@mail.com,Resistencia,PyME,2024-02-11,2
+171,Santiago Sánchez,santiago.sanchez171@mail.com,San Isidro,Minorista,2023-07-22,3
+172,Paula Martínez,paula.martinez172@mail.com,Mar del Plata,Minorista,2023-09-13,4
+173,Diego Castro,diego.castro173@mail.com,No informada,Minorista,2023-06-01,5
+174,Gonzalo Álvarez,gonzalo.alvarez174@mail.com,Neuquén,PyME,2022-05-23,6
+175,Mateo Torres,mateo.torres175@mail.com,Río Gallegos,Corporativo,2022-03-15,7
+176,Bruno Sánchez,bruno.sanchez176@mail.com,Rafaela,Minorista,2023-09-03,8
+177,Carolina Torres,carolina.torres177@mail.com,San Miguel de Tucumán,Minorista,2022-12-25,1
+178,Tomás Acosta,tomas.acosta178@mail.com,Formosa,PyME,2022-10-15,2
+179,Lucía Ramírez,lucia.ramirez179@mail.com,Morón,PyME,2022-05-11,3
+180,Santiago Pérez,santiago.perez180@mail.com,Mar del Plata,Minorista,2024-02-18,4
+181,Florencia Suárez,florencia.suarez181@mail.com,Mendoza,PyME,2023-07-22,5
+182,Federico Díaz,federico.diaz182@mail.com,Neuquén,Minorista,2023-09-02,6
+183,Bruno Benítez,bruno.benitez183@mail.com,Ushuaia,Minorista,2024-04-13,7
+184,Sofía Gómez,sofia.gomez184@mail.com,Villa María,Sin segmento,2023-09-18,8
+185,Nicolás Rodríguez,nicolas.rodriguez185@mail.com,San Miguel de Tucumán,Minorista,2022-08-10,1
+186,María Sánchez,maria.sanchez186@mail.com,Corrientes,Minorista,2023-02-12,2
+187,Gonzalo Díaz,gonzalo.diaz187@mail.com,CABA,Corporativo,2023-03-27,3
+188,Lucía Rodríguez,lucia.rodriguez188@mail.com,Santa Fe,PyME,2024-12-11,4
+189,Carolina Castro,carolina.castro189@mail.com,San Luis,Minorista,2024-07-14,5
+190,Paula Flores,paula.flores190@mail.com,General Roca,PyME,2022-11-04,6
+191,Agustina Rodríguez,agustina.rodriguez191@mail.com,Comodoro Rivadavia,Minorista,2023-12-03,7
+192,Juan Díaz,No informado,Rafaela,Minorista,2024-09-05,8
+193,Julieta Rodríguez,julieta.rodriguez193@mail.com,San Miguel de Tucumán,Minorista,2024-06-19,1
+194,Federico Flores,federico.flores194@mail.com,Resistencia,Minorista,2023-05-21,2
+195,Agustina Benítez,agustina.benitez195@mail.com,La Plata,Minorista,2022-12-23,3
+196,Agustina Suárez,agustina.suarez196@mail.com,Rosario,Minorista,2024-07-17,4
+197,Tomás Acosta,tomas.acosta197@mail.com,San Luis,Corporativo,2023-09-14,5
+198,Sofía Sánchez,sofia.sanchez198@mail.com,Bariloche,Minorista,2023-03-25,6
+199,Lucía López,lucia.lopez199@mail.com,Ushuaia,Minorista,2022-02-04,7
+200,Tomás Álvarez,tomas.alvarez200@mail.com,Villa María,Minorista,2022-09-27,8
+201,Paula Sánchez,paula.sanchez201@mail.com,San Miguel de Tucumán,Minorista,2022-09-10,1
+202,Juan Ruiz,juan.ruiz202@mail.com,Formosa,Minorista,2024-08-25,2
+203,Martín Ruiz,martin.ruiz203@mail.com,San Isidro,Minorista,2024-09-17,3
+204,Federico Molina,federico.molina204@mail.com,Rosario,Minorista,2024-02-27,4
+205,Santiago García,santiago.garcia205@mail.com,No informada,Minorista,2023-07-02,5
+206,Bruno Flores,bruno.flores206@mail.com,Bariloche,Minorista,2024-09-21,6
+207,Juan Torres,juan.torres207@mail.com,Ushuaia,Minorista,2023-09-14,7
+208,María Ramírez,maria.ramirez208@mail.com,Villa María,Minorista,2024-10-08,8
+209,Julieta Benítez,julieta.benitez209@mail.com,Salta,Corporativo,2022-12-13,1
+210,Gonzalo Castro,gonzalo.castro210@mail.com,Resistencia,Minorista,2024-12-26,2
+211,María Oña,maria.ona211@mail.com,Morón,PyME,2023-06-29,3
+212,María Suárez,maria.suarez212@mail.com,Santa Fe,Minorista,2023-12-07,4
+213,Santiago Herrera,santiago.herrera213@mail.com,San Juan,PyME,2024-10-15,5
+214,Gonzalo Romero,gonzalo.romero214@mail.com,Bariloche,PyME,2023-03-03,6
+215,Nicolás Molina,nicolas.molina215@mail.com,Río Gallegos,Minorista,2024-04-14,7
+216,Paula López,paula.lopez216@mail.com,Rafaela,Minorista,2024-10-03,8
+217,Santiago Molina,santiago.molina217@mail.com,Salta,Minorista,2024-07-21,1
+218,Diego López,No informado,Resistencia,PyME,2022-07-21,2
+219,Gonzalo Benítez,gonzalo.benitez219@mail.com,Morón,PyME,2022-10-13,3
+220,Martín Ramírez,martin.ramirez220@mail.com,Córdoba,Minorista,2022-08-12,4
+221,Juan Rodríguez,juan.rodriguez221@mail.com,San Luis,Corporativo,2022-01-18,5
+222,Valentina Suárez,valentina.suarez222@mail.com,No informada,PyME,2023-08-08,6
+223,Carolina Yáñez,carolina.yanez223@mail.com,Río Gallegos,PyME,2024-03-26,7
+224,María Ruiz,maria.ruiz224@mail.com,Villa María,Minorista,2023-09-08,8
+225,Bruno Benítez,bruno.benitez225@mail.com,Santiago del Estero,Minorista,2023-01-09,1
+226,Valentina Castro,valentina.castro226@mail.com,Formosa,Minorista,2022-12-05,2
+227,Valentina Benítez,No informado,CABA,Minorista,2022-12-02,3
+228,Camila Benítez,camila.benitez228@mail.com,Córdoba,Minorista,2022-01-16,4
+229,Nicolás Acosta,nicolas.acosta229@mail.com,Mendoza,Minorista,2022-08-20,5
+230,Federico Pérez,federico.perez230@mail.com,General Roca,Sin segmento,2023-09-23,6
+231,Diego Ruiz,diego.ruiz231@mail.com,Río Gallegos,Minorista,2023-07-27,7
+232,Martín Gómez,martin.gomez232@mail.com,Villa María,Minorista,2023-05-12,8
+233,Diego Benítez,diego.benitez233@mail.com,Santiago del Estero,Minorista,,1
+234,Juan Rodríguez,No informado,Formosa,Corporativo,2024-06-12,2
+235,Tomás Rodríguez,tomas.rodriguez235@mail.com,Morón,Minorista,2023-07-15,3
+236,Carolina Martínez,carolina.martinez236@mail.com,Córdoba,PyME,2022-10-23,4
+237,María Benítez,maria.benitez237@mail.com,Mendoza,Minorista,2022-08-06,5
+238,Paula Acosta,paula.acosta238@mail.com,Neuquén,Minorista,2024-09-04,6
+239,Agustina Flores,agustina.flores239@mail.com,Comodoro Rivadavia,Corporativo,2024-01-01,7
+240,Agustina Suárez,agustina.suarez240@mail.com,Villa María,Minorista,2023-12-23,8
